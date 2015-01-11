@@ -2,15 +2,15 @@
 比如下面这个加法class:
 
 
-    `using System;`
+    `using System;
 
-    `public class original_class`
-    `{`
-        `public int add(int a, int b)`
-        `{`
-            `return a+b;`
-        `}`
-    `}`
+    public class original_class
+    {
+        public int add(int a, int b)
+        {
+            return a+b;
+        }
+    }`
 
 
 之后如果用nunit的话，需要另一个测试用的class：
