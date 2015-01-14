@@ -6,8 +6,8 @@
     FIX.4.4
     FIX.5.0-5.0SP1
     FIX.5.0SP2+ 
-All the examples in this page are based on **FIX.4.2**
-**FIXML** is not discussed here.
+1. All the examples in this page are based on **FIX.4.2**
+2. **FIXML** is not discussed here.
 
 
 
