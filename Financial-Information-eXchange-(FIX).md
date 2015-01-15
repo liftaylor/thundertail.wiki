@@ -20,7 +20,7 @@ BUY 100 CVS MKT DAY
 60=20090323-15:40:29^A 21=1^A 207=N^A 10=139^A
 ### Details
 | Tag| Value| Tag Name|
-| ------------- |:-------------:| -----:|
+| :-------------:|:-------------:| :-------------:|
 |8|FIX.4.2|BeginString|
 |9|145|BodyLength|
 |10|139|CheckSum|
@@ -52,7 +52,7 @@ Ref: [http://corp-web.b2bits.com/fixanet/doc/html/html/464a7a55-67c0-483d-95e4-1
 ##  New Order Single -- Full Structure
 
 | Tag| Field Name| Req'd|Comments|
-| ------------- |:-------------:| --------:| -----------:|
+| :-------------:|:-------------:| :-------------:| :-------------:|
 | [MessageHeader ](http://www.onixs.biz/fix-dictionary/4.2/compBlock_StandardHeader.html)| MessageHeader  |	 Y 	|MsgType <35> = D|
 |11 |	ClOrdID |	Y 	|Unique identifier of the order as assigned by institution.|
 |109 |	ClientID |	N |	Used for firm identification in third-party transactions (should not be a substitute for OnBehalfOfCompID <115>/DeliverToCompID <128>).|
